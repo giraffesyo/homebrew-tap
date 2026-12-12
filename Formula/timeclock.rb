@@ -1,8 +1,8 @@
 class Timeclock < Formula
   desc "Track time, manage timesheets, and export reports from your terminal"
   homepage "https://github.com/giraffesyo/timeclock"
-  url "https://github.com/giraffesyo/timeclock/archive/refs/tags/timeclock-v0.9.0.tar.gz"
-  sha256 "30ff702dda78f9de5d2b6f88d1ee27dfd1d170355aad3871bc10e6efd84281b0"
+  url "https://github.com/giraffesyo/timeclock/archive/refs/tags/timeclock-v0.35.0.tar.gz"
+  sha256 "8c8dda1643717efbdc7320fa07ba3c85dde73ad39252c7f92d6b7525ff6382f1"
   license "Apache-2.0"
   head "https://github.com/giraffesyo/timeclock.git", branch: "canary"
 
