@@ -1,8 +1,8 @@
 class Understudy < Formula
   desc "Ansible-compatible automation engine written in Go"
   homepage "https://github.com/giraffesyo/understudy"
-  url "https://github.com/giraffesyo/understudy/archive/refs/tags/v0.2.1.tar.gz"
-  sha256 "8ecf458b116a976a6a9ec791ce68372c990c45fecf20fa3b70b0e29c7233d716"
+  url "https://github.com/giraffesyo/understudy/archive/refs/tags/v0.2.5.tar.gz"
+  sha256 "2cef926da5f969642142bde7805029a5f77e8ec01b2538ebc184494685e9a14f"
   license "Apache-2.0"
   head "https://github.com/giraffesyo/understudy.git", branch: "canary"
 
